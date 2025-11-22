@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EmployeeApi.Core\EmployeeApi.Core.csproj" />
+    <ProjectReference Include="..\EmployeeApi.Data\EmployeeApi.Data.csproj" />
+    <ProjectReference Include="..\EmployeeApi.Domain\EmployeeApi.Domain.csproj" />
+    <ProjectReference Include="..\EmployeeApi.Infrastructure\EmployeeApi.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="SqlQuery.txt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <LastGenOutput>SqlQuery.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Service Include="{508349b6-6b84-4df5-91f0-309beebad82d}" />
+  </ItemGroup>
+
+</Project>
